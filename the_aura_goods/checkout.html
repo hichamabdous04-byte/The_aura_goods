@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Checkout - The Aura Goods</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="brand">
+    <h1 data-i18n="store_name">The Aura Goods</h1>
+  </div>
+  <nav class="nav">
+    <a href="index.html" data-i18n="home">Accueil / الرئيسية</a>
+    <a href="cart.html" data-i18n="cart">Panier / سلة</a>
+    <div class="lang-switch">
+      <button id="lang-fr">FR</button>
+      <button id="lang-ar">AR</button>
+    </div>
+  </nav>
+</header>
+
+<main class="checkout-page">
+  <h2 data-i18n="checkout_title">Formulaire de confirmation de commande / نموذج تأكيد الطلب</h2>
+  <form id="checkout-form">
+    <label data-i18n="label_name">Nom complet / الإسم الكامل</label>
+    <input type="text" id="buyer-name" required>
+
+    <label data-i18n="label_phone">Numéro de téléphone / رقم الهاتف</label>
+    <input type="tel" id="buyer-phone" required>
+
+    <label data-i18n="label_address">Adresse complète / العنوان الكامل</label>
+    <input type="text" id="buyer-address" required>
+
+    <label data-i18n="label_city">Ville / المدينة</label>
+    <input type="text" id="buyer-city" required>
+
+    <label data-i18n="label_notes">Remarques (optionnel) / ملاحظات (اختياري)</label>
+    <textarea id="buyer-notes"></textarea>
+
+    <button type="submit" class="btn" data-i18n="confirm_order">Confirmer la commande / تأكيد الطلب</button>
+  </form>
+
+  <div id="success-msg" class="success" style="display:none;"></div>
+</main>
+
+<footer class="site-footer">
+  <p>&copy; <span id="year"></span> The Aura Goods</p>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>

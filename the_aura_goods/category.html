@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>The Aura Goods - Category</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="brand">
+    <h1 data-i18n="store_name">The Aura Goods</h1>
+  </div>
+  <nav class="nav">
+    <a href="index.html" data-i18n="home">Accueil / الرئيسية</a>
+    <a href="category.html?cat=wallets" data-i18n="wallets">Portefeuilles / محافظ</a>
+    <a href="category.html?cat=watches" data-i18n="watches">Montres / ساعات</a>
+    <a href="category.html?cat=accessories" data-i18n="accessories">Accessoires / إكسسوارات</a>
+    <a href="cart.html" data-i18n="cart">Panier / سلة</a>
+    <div class="lang-switch">
+      <button id="lang-fr">FR</button>
+      <button id="lang-ar">AR</button>
+    </div>
+  </nav>
+</header>
+
+<main>
+  <section class="prod-listing">
+    <h2 id="cat-title"></h2>
+    <div id="products-grid" class="grid"></div>
+    <div class="pagination" id="pagination"></div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <p>&copy; <span id="year"></span> The Aura Goods</p>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
